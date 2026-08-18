@@ -99,6 +99,9 @@ The application will open in your browser at:
 http://localhost:8501
 ```
 
+Deployed at
+https://heart-disease-predictor-01a.streamlit.app/
+
 ## 🤖 Machine Learning Model
 
 The application uses **Logistic Regression** to make predictions.
